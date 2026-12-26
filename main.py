@@ -8,8 +8,8 @@ when they blink, hesitate, and disappear without a message.
 import os
 
 PARTS = [
-    "The dots stopped, so I took off the lipstick I'd put on to read a text",
-    "somehow I'd dressed my mouth for a verdict that never arrived.",
+    "The dots stopped, so I wiped off the lipstick I'd put on to read a text",
+    "I'd dressed my mouth like a juror for a verdict that never came.",
 ]
 
 LINE = "—".join(PARTS)
